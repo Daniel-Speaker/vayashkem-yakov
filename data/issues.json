@@ -1,0 +1,228 @@
+[
+ {
+  "id": "vayechi",
+  "no": 5,
+  "date": "2026-12-26",
+  "year": 5787,
+  "sefer": "bereishis",
+  "day": 16,
+  "month": "teves",
+  "name": {
+   "he": "ויחי",
+   "en": "Vayechi",
+   "fr": "Vaye’hi",
+   "pt": "Vaychi"
+  },
+  "special": "chazak",
+  "langs": [
+   "en",
+   "fr",
+   "pt"
+  ],
+  "pages": {
+   "en": 4,
+   "fr": 4,
+   "pt": 4
+  },
+  "text": [
+   "en",
+   "fr",
+   "pt"
+  ],
+  "inside": {
+   "en": [
+    [
+     8,
+     "I live for you",
+     "Story"
+    ],
+    [
+     1,
+     "Thirty-four years of life",
+     "Baal HaTurim · Ohr HaChaim"
+    ],
+    [
+     6,
+     "Sword and bow: two tools of prayer",
+     "Meshech Chochmah · Maskil L’David · Mayanah shel Torah"
+    ],
+    [
+     12,
+     "Lashon hara: an arrow that does not return",
+     "Shaarei Teshuvah · Rashi"
+    ],
+    [
+     16,
+     "Riddles on Parashas Vayechi",
+     ""
+    ]
+   ],
+   "fr": [
+    [
+     8,
+     "Je vis pour toi",
+     "Récit"
+    ],
+    [
+     1,
+     "Trente-quatre années de vie",
+     "Baal HaTourim · Or Ha’Haïm"
+    ],
+    [
+     6,
+     "L’épée et l’arc : deux outils de la prière",
+     "Mechekh ’Hokhma · Maskil LeDavid · Maayana chel Torah"
+    ],
+    [
+     12,
+     "La médisance : une flèche sans retour",
+     "Chaaré Techouva · Rachi"
+    ],
+    [
+     16,
+     "Énigmes sur la paracha Vaye’hi",
+     ""
+    ]
+   ],
+   "pt": [
+    [
+     8,
+     "Eu vivo por você",
+     "História"
+    ],
+    [
+     1,
+     "Trinta e quatro anos de vida",
+     "Baal HaTurim · Or HaChaim"
+    ],
+    [
+     6,
+     "Espada e arco: duas ferramentas da oração",
+     "Meshech Chochmá · Maskil LeDavid · Maayaná shel Torá"
+    ],
+    [
+     12,
+     "A maledicência: uma flecha sem volta",
+     "Shaarê Teshuvá · Rashi"
+    ],
+    [
+     16,
+     "Charadas sobre a parashá Vaychi",
+     ""
+    ]
+   ]
+  }
+ },
+ {
+  "id": "vayigash",
+  "no": 4,
+  "date": "2026-12-19",
+  "year": 5787,
+  "sefer": "bereishis",
+  "day": 9,
+  "month": "teves",
+  "name": {
+   "he": "ויגש",
+   "en": "Vayigash",
+   "fr": "Vayigach",
+   "pt": "Vayigash"
+  },
+  "special": null,
+  "langs": [
+   "he",
+   "en",
+   "fr",
+   "pt"
+  ],
+  "pages": {
+   "he": 4,
+   "en": 4,
+   "fr": 4,
+   "pt": 4
+  }
+ },
+ {
+  "id": "miketz",
+  "no": 3,
+  "date": "2026-12-12",
+  "year": 5787,
+  "sefer": "bereishis",
+  "day": 2,
+  "month": "teves",
+  "name": {
+   "he": "מקץ",
+   "en": "Miketz",
+   "fr": "Mikets",
+   "pt": "Miketz"
+  },
+  "special": "zos",
+  "langs": [
+   "he",
+   "en",
+   "fr",
+   "pt"
+  ],
+  "pages": {
+   "he": 4,
+   "en": 4,
+   "fr": 8,
+   "pt": 8
+  }
+ },
+ {
+  "id": "vayeshev",
+  "no": 2,
+  "date": "2026-12-05",
+  "year": 5787,
+  "sefer": "bereishis",
+  "day": 25,
+  "month": "kislev",
+  "name": {
+   "he": "וישב",
+   "en": "Vayeshev",
+   "fr": "Vayéchev",
+   "pt": "Vayeshev"
+  },
+  "special": "chanukah",
+  "langs": [
+   "he",
+   "en",
+   "fr",
+   "pt"
+  ],
+  "pages": {
+   "he": 4,
+   "en": 4,
+   "fr": 4,
+   "pt": 4
+  }
+ },
+ {
+  "id": "vayishlach",
+  "no": 1,
+  "date": "2026-11-28",
+  "year": 5787,
+  "sefer": "bereishis",
+  "day": 18,
+  "month": "kislev",
+  "name": {
+   "he": "וישלח",
+   "en": "Vayishlach",
+   "fr": "Vayichla’h",
+   "pt": "Vayishlach"
+  },
+  "special": null,
+  "langs": [
+   "he",
+   "en",
+   "fr",
+   "pt"
+  ],
+  "pages": {
+   "he": 2,
+   "en": 4,
+   "fr": 4,
+   "pt": 4
+  }
+ }
+]
