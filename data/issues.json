@@ -34,80 +34,212 @@
     [
      8,
      "I live for you",
-     "Story"
+     "Story",
+     [
+      3,
+      0.0428,
+      0.0696,
+      0.2936,
+      0.0665
+     ]
     ],
     [
      1,
      "Thirty-four years of life",
-     "Baal HaTurim · Ohr HaChaim"
+     "Baal HaTurim · Ohr HaChaim",
+     [
+      1,
+      0.0428,
+      0.4069,
+      0.2936,
+      0.0801
+     ]
     ],
     [
      6,
      "Sword and bow: two tools of prayer",
-     "Meshech Chochmah · Maskil L’David · Mayanah shel Torah"
+     "Meshech Chochmah · Maskil L’David · Mayanah shel Torah",
+     [
+      2,
+      0.3532,
+      0.1867,
+      0.2936,
+      0.1013
+     ]
     ],
     [
      12,
      "Lashon hara: an arrow that does not return",
-     "Shaarei Teshuvah · Rashi"
+     "Shaarei Teshuvah · Rashi",
+     [
+      3,
+      0.6636,
+      0.416,
+      0.2936,
+      0.0935
+     ]
     ],
     [
      16,
      "Riddles on Parashas Vayechi",
-     ""
+     "",
+     [
+      4,
+      0.3532,
+      0.475,
+      0.2936,
+      0.0307
+     ]
     ]
    ],
    "fr": [
     [
      8,
      "Je vis pour toi",
-     "Récit"
+     "Récit",
+     [
+      3,
+      0.0428,
+      0.2008,
+      0.2936,
+      0.0665
+     ]
     ],
     [
      1,
      "Trente-quatre années de vie",
-     "Baal HaTourim · Or Ha’Haïm"
+     "Baal HaTourim · Or Ha’Haïm",
+     [
+      1,
+      0.0428,
+      0.4069,
+      0.2936,
+      0.0801
+     ]
     ],
     [
      6,
      "L’épée et l’arc : deux outils de la prière",
-     "Mechekh ’Hokhma · Maskil LeDavid · Maayana chel Torah"
+     "Mechekh ’Hokhma · Maskil LeDavid · Maayana chel Torah",
+     [
+      2,
+      0.3532,
+      0.2368,
+      0.2936,
+      0.1013
+     ]
     ],
     [
      12,
      "La médisance : une flèche sans retour",
-     "Chaaré Techouva · Rachi"
+     "Chaaré Techouva · Rachi",
+     [
+      3,
+      0.6636,
+      0.4343,
+      0.2936,
+      0.0801
+     ]
     ],
     [
      16,
      "Énigmes sur la paracha Vaye’hi",
-     ""
+     "",
+     [
+      4,
+      0.3532,
+      0.4447,
+      0.2936,
+      0.0307
+     ]
     ]
    ],
    "pt": [
     [
      8,
      "Eu vivo por você",
-     "História"
+     "História",
+     [
+      3,
+      0.0428,
+      0.202,
+      0.2936,
+      0.0665
+     ]
     ],
     [
      1,
      "Trinta e quatro anos de vida",
-     "Baal HaTurim · Or HaChaim"
+     "Baal HaTurim · Or HaChaim",
+     [
+      1,
+      0.0428,
+      0.3877,
+      0.2936,
+      0.0801
+     ]
     ],
     [
      6,
      "Espada e arco: duas ferramentas da oração",
-     "Meshech Chochmá · Maskil LeDavid · Maayaná shel Torá"
+     "Meshech Chochmá · Maskil LeDavid · Maayaná shel Torá",
+     [
+      2,
+      0.3532,
+      0.2302,
+      0.2936,
+      0.1147
+     ]
     ],
     [
      12,
      "A maledicência: uma flecha sem volta",
-     "Shaarê Teshuvá · Rashi"
+     "Shaarê Teshuvá · Rashi",
+     [
+      3,
+      0.6636,
+      0.4246,
+      0.2936,
+      0.0801
+     ]
     ],
     [
      16,
      "Charadas sobre a parashá Vaychi",
+     "",
+     [
+      4,
+      0.3532,
+      0.4695,
+      0.2936,
+      0.0467
+     ]
+    ]
+   ],
+   "he": [
+    [
+     8,
+     "אני חי בשבילך",
+     "סיפור"
+    ],
+    [
+     1,
+     "שלושים וארבע שנים של חיים",
+     "בעל הטורים · אור החיים"
+    ],
+    [
+     6,
+     "חרב וקשת, שני כלים בתפילה",
+     "משך חכמה · משכיל לדוד · מעינה של תורה"
+    ],
+    [
+     12,
+     "לשון הרע: חץ שאין לו חזרה",
+     "שערי תשובה · רש״י"
+    ],
+    [
+     16,
+     "חידות לפרשת ויחי",
      ""
     ]
    ]

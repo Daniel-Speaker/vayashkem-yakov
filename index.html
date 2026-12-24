@@ -147,9 +147,11 @@ footer{background:var(--navy);color:#dfe6f0;padding-block:24px;font:400 16px/1.5
 .seg [aria-pressed=true]{background:var(--navy);color:#fff}
 .zm{display:flex;gap:6px}
 #scroll{overflow:auto;direction:ltr}
-#pages{margin:0 auto;padding:12px 0 24px}
+#pages{position:relative;margin:0 auto;padding:12px 0 24px}
 #pages img{display:block;width:100%;height:auto;background:var(--paper);margin-bottom:14px;box-shadow:0 1px 6px #0004;cursor:zoom-in}
 #pages.big img{cursor:zoom-out}
+.mark{position:absolute;border:3px solid var(--red);border-radius:4px;pointer-events:none;animation:mk 2.6s forwards}
+@keyframes mk{0%,65%{opacity:1}100%{opacity:0}}
 #read{max-width:720px;margin:auto;padding:26px 20px 10px;font-size:calc(19px*var(--rs,1));line-height:1.65}
 #read .toc{margin:0 0 30px;padding:14px 18px;background:#fff;border:1px solid var(--gold);border-radius:8px;font:600 17px/1.4 var(--sans)}
 #read .toc summary{cursor:pointer;font:400 20px var(--head);color:var(--navy);min-height:30px}
@@ -169,7 +171,7 @@ footer{background:var(--navy);color:#dfe6f0;padding-block:24px;font:400 16px/1.5
 @media(max-width:600px){#back span{display:none}.bar .in{gap:4px}.tool{gap:6px;padding-inline:8px}.tool button,.tool a{padding:0 10px;font-size:15px}.nx .btn{flex:1 1 100%}}
 </style>
 <div class="bar"><div class="in"><button id="back"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3L5 10l7 7"/></svg><span></span></button><strong id="vt"></strong><div class="lm" id="vl"></div></div></div>
-<div class="tool"><div class="seg" id="seg"><button id="mt"></button><button id="mp"></button></div><div class="zm"><button id="zo">A−</button><button id="zi">A+</button></div><a id="wa" target="_blank" rel="noopener">WhatsApp</a><a id="pdf" download></a></div>
+<div class="tool"><div class="seg" id="seg"><button id="mp"></button><button id="mt"></button></div><div class="zm"><button id="zo">A−</button><button id="zi">A+</button></div><a id="wa" target="_blank" rel="noopener">WhatsApp</a><a id="pdf" download></a></div>
 <div id="read"></div>
 <div id="scroll"><div id="pages"></div></div>
 <div class="in nx"><button class="btn" id="older"></button><button class="btn p" id="newer"></button></div>

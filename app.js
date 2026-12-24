@@ -4,22 +4,22 @@ const LN={he:'עברית',en:'English',fr:'Français',pt:'Português'};
 const CODE={he:'HE',en:'EN',fr:'FR',pt:'POR'},SHORT={he:'עב',en:'EN',fr:'FR',pt:'PT'};
 const MAIL='vayashkemyaakov@gmail.com',SITE=/claude/.test(location.hostname)?'https://vayashkem.com/':location.origin+location.pathname;
 const T={
-en:{nav1:'All issues',nav2:'Get it weekly',desc:'A weekly Torah digest: divrei Torah on the parsha, stories of tzaddikim, mussar, halachah, riddles and Daf Yomi.',now:'This Shabbos',last:'Latest issue',read:'Read the issue',inside:'Inside this issue',avail:'Available in',past:'Find an issue',mt:'Easy read',mp:'Printed pages',toc:'In this issue',chazak:'Shabbos Chazak',sub1:'Get it every week',sub2:'Free by email, in the language you choose.',sub3:'Ask to receive it',ded1:'Dedicate an issue',ded2:'For a yahrzeit, a bris, a refuah sheleimah or any simchah. Free of charge, ready to print and hand out.',ded3:'Dedicate an issue',topics:[['Prayer'],['Teshuvah'],['Yosef'],['Chanukah'],['Lashon hara'],['Riddles','riddle']],
+en:{nav1:'All issues',nav2:'Get it weekly',desc:'A weekly Torah digest: divrei Torah on the parsha, stories of tzaddikim, mussar, halachah, riddles and Daf Yomi.',now:'This Shabbos',last:'Latest issue',read:'Read the issue',inside:'Inside this issue',avail:'Available in',past:'Find an issue',mt:'Large text',mp:'Printed pages',toc:'In this issue',chazak:'Shabbos Chazak',sub1:'Get it every week',sub2:'Free by email, in the language you choose.',sub3:'Ask to receive it',ded1:'Dedicate an issue',ded2:'For a yahrzeit, a bris, a refuah sheleimah or any simchah. Free of charge, ready to print and hand out.',ded3:'Dedicate an issue',topics:[['Prayer'],['Teshuvah'],['Yosef'],['Chanukah'],['Lashon hara'],['Riddles','riddle']],
  lang:'Language',title:'Vayashkem Yaakov',verse:'“And Yaakov arose early in the morning” (Bereishis 28:18)',p1:'The Chafetz Chaim zt”l',p2:'The Chazon Ish zt”l',p3:'The Brisker Rav zt”l',p4:'Rav Moshe Feinstein zt”l',
 week:'Parsha',search:'Search the issues',ph:'Parsha, topic or any word',allw:'All weeks',par:'Parshas',no:'No.',n1:'1 week',nn:'{n} weeks',found:'Found on page',
  none:'No issue matches. Try another word, or choose All weeks.',write:'Comments, answers and chiddushim:',respect:'Contains divrei Torah: please treat with respect.',
  back:'All issues',pdf:'PDF',older:'Previous week',newer:'Next week',page:'Page',zin:'Zoom in',zout:'Zoom out',chanukah:'Shabbos Chanukah',zos:'Shabbos Chanukah · Zos Chanukah',kislev:'Kislev',teves:'Teves',bereishis:'Sefer Bereishis',err:'The archive could not load. Please refresh the page.'},
-he:{nav1:'כל החוברות',nav2:'קבלה מדי שבוע',desc:'חוברת תורנית שבועית: דברי תורה על הפרשה, סיפורי צדיקים, מוסר, הלכה, חידות והדף היומי.',now:'השבת הזאת',last:'החוברת האחרונה',read:'לקריאת החוברת',inside:'בחוברת הזאת',avail:'זמין בשפות',past:'חיפוש חוברת',mt:'קריאה נוחה',mp:'דפי החוברת',toc:'בחוברת הזאת',chazak:'שבת חזק',sub1:'קבלו את החוברת מדי שבוע',sub2:'ללא עלות, במייל, בשפה שתבחרו.',sub3:'בקשה לקבלת החוברת',ded1:'הקדשת חוברת',ded2:'ליארצייט, לברית, לרפואה שלמה או לכל שמחה. ללא עלות, מוכנה להדפסה ולחלוקה.',ded3:'להקדשת חוברת',topics:[['תפילה'],['תשובה'],['יוסף'],['חנוכה'],['לשון הרע'],['חידות','חידה']],
+he:{nav1:'כל החוברות',nav2:'קבלה מדי שבוע',desc:'חוברת תורנית שבועית: דברי תורה על הפרשה, סיפורי צדיקים, מוסר, הלכה, חידות והדף היומי.',now:'השבת הזאת',last:'החוברת האחרונה',read:'לקריאת החוברת',inside:'בחוברת הזאת',avail:'זמין בשפות',past:'חיפוש חוברת',mt:'טקסט גדול',mp:'דפי החוברת',toc:'בחוברת הזאת',chazak:'שבת חזק',sub1:'קבלו את החוברת מדי שבוע',sub2:'ללא עלות, במייל, בשפה שתבחרו.',sub3:'בקשה לקבלת החוברת',ded1:'הקדשת חוברת',ded2:'ליארצייט, לברית, לרפואה שלמה או לכל שמחה. ללא עלות, מוכנה להדפסה ולחלוקה.',ded3:'להקדשת חוברת',topics:[['תפילה'],['תשובה'],['יוסף'],['חנוכה'],['לשון הרע'],['חידות','חידה']],
  lang:'שפה',title:'',verse:'״וַיַּשְׁכֵּם יַעֲקֹב בַּבֹּקֶר״ (בראשית כח, יח)',p1:'מרן החפץ חיים זצ״ל',p2:'מרן החזון איש זצ״ל',p3:'מרן הגרי״ז מבריסק זצ״ל',p4:'מרן רבי משה פיינשטיין זצ״ל',
 week:'פרשה',search:'חיפוש בחוברות',ph:'פרשה, נושא או כל מילה',allw:'כל השבועות',par:'פרשת',no:'מס׳',n1:'שבוע אחד',nn:'{n} שבועות',found:'נמצא בעמוד',
  none:'לא נמצאה חוברת מתאימה. נסו מילה אחרת, או בחרו את כל השבועות.',write:'הערות, תשובות וחידושים:',respect:'החוברת מכילה דברי תורה, נא לשמור על קדושתה.',
  back:'כל החוברות',pdf:'PDF',older:'השבוע הקודם',newer:'השבוע הבא',page:'עמוד',zin:'הגדלה',zout:'הקטנה',chanukah:'שבת חנוכה',zos:'שבת חנוכה · זאת חנוכה',kislev:'בכסלו',teves:'בטבת',bereishis:'ספר בראשית',err:'הארכיון לא נטען. נא לרענן את הדף.'},
-fr:{nav1:'Tous les numéros',nav2:'Le recevoir',desc:'Un recueil de Torah hebdomadaire : divré Torah sur la paracha, récits de tsaddikim, moussar, halakha, énigmes et Daf Yomi.',now:'Ce Chabbat',last:'Dernier numéro',read:'Lire le numéro',inside:'Dans ce numéro',avail:'Disponible en',past:'Trouver un numéro',mt:'Lecture facile',mp:'Pages imprimées',toc:'Dans ce numéro',chazak:'Chabbat ’Hazak',sub1:'Recevez-le chaque semaine',sub2:'Gratuit, par e-mail, dans la langue de votre choix.',sub3:'Demander à le recevoir',ded1:'Dédier un numéro',ded2:'Pour une hazkara, une brit, une refoua chelema ou toute sim’ha. Gratuit, prêt à imprimer et à distribuer.',ded3:'Dédier un numéro',topics:[['Prière'],['Techouva'],['Yossef'],['’Hanouka','hanouka'],['Énigmes','énigme']],
+fr:{nav1:'Tous les numéros',nav2:'Le recevoir',desc:'Un recueil de Torah hebdomadaire : divré Torah sur la paracha, récits de tsaddikim, moussar, halakha, énigmes et Daf Yomi.',now:'Ce Chabbat',last:'Dernier numéro',read:'Lire le numéro',inside:'Dans ce numéro',avail:'Disponible en',past:'Trouver un numéro',mt:'Grand texte',mp:'Pages imprimées',toc:'Dans ce numéro',chazak:'Chabbat ’Hazak',sub1:'Recevez-le chaque semaine',sub2:'Gratuit, par e-mail, dans la langue de votre choix.',sub3:'Demander à le recevoir',ded1:'Dédier un numéro',ded2:'Pour une hazkara, une brit, une refoua chelema ou toute sim’ha. Gratuit, prêt à imprimer et à distribuer.',ded3:'Dédier un numéro',topics:[['Prière'],['Techouva'],['Yossef'],['’Hanouka','hanouka'],['Énigmes','énigme']],
  lang:'Langue',title:'Vayachkem Yaakov',verse:'« Yaakov se leva de bon matin » (Béréchit 28, 18)',p1:'Le ’Hafets ’Haïm zatsal',p2:'Le ’Hazon Ich zatsal',p3:'Le Rav de Brisk zatsal',p4:'Rav Moché Feinstein zatsal',
 week:'Paracha',search:'Rechercher dans les numéros',ph:'Paracha, thème ou mot',allw:'Toutes les semaines',par:'Paracha',no:'N°',n1:'1 semaine',nn:'{n} semaines',found:'Trouvé page',
  none:'Aucun numéro ne correspond. Essayez un autre mot, ou choisissez toutes les semaines.',write:'Remarques, réponses et ’hidouchim :',respect:'Paroles de Torah : à traiter avec respect.',
  back:'Tous les numéros',pdf:'PDF',older:'Semaine précédente',newer:'Semaine suivante',page:'Page',zin:'Agrandir',zout:'Réduire',chanukah:'Chabbat ’Hanouka',zos:'Chabbat ’Hanouka · Zot ’Hanouka',kislev:'Kislev',teves:'Tévet',bereishis:'Séfer Béréchit',err:'Les archives n’ont pas pu être chargées. Actualisez la page.'},
-pt:{nav1:'Todas as edições',nav2:'Receber',desc:'Uma coletânea semanal de Torá: divrê Torá sobre a parashá, histórias de tsadikim, mussar, halachá, charadas e Daf Yomi.',now:'Este Shabat',last:'Última edição',read:'Ler a edição',inside:'Nesta edição',avail:'Disponível em',past:'Encontrar uma edição',mt:'Leitura fácil',mp:'Páginas impressas',toc:'Nesta edição',chazak:'Shabat Chazak',sub1:'Receba toda semana',sub2:'Grátis, por e-mail, no idioma que preferir.',sub3:'Pedir para receber',ded1:'Dedicar uma edição',ded2:'Para um yahrzeit, um brit, uma refuá shelemá ou qualquer simchá. Grátis, pronta para imprimir e distribuir.',ded3:'Dedicar uma edição',topics:[['Oração'],['Teshuvá'],['Yossef'],['Chanuká'],['Charadas','charada']],
+pt:{nav1:'Todas as edições',nav2:'Receber',desc:'Uma coletânea semanal de Torá: divrê Torá sobre a parashá, histórias de tsadikim, mussar, halachá, charadas e Daf Yomi.',now:'Este Shabat',last:'Última edição',read:'Ler a edição',inside:'Nesta edição',avail:'Disponível em',past:'Encontrar uma edição',mt:'Texto grande',mp:'Páginas impressas',toc:'Nesta edição',chazak:'Shabat Chazak',sub1:'Receba toda semana',sub2:'Grátis, por e-mail, no idioma que preferir.',sub3:'Pedir para receber',ded1:'Dedicar uma edição',ded2:'Para um yahrzeit, um brit, uma refuá shelemá ou qualquer simchá. Grátis, pronta para imprimir e distribuir.',ded3:'Dedicar uma edição',topics:[['Oração'],['Teshuvá'],['Yossef'],['Chanuká'],['Charadas','charada']],
  lang:'Idioma',title:'Vayashkem Yaacov',verse:'“E Yaacov levantou-se de madrugada” (Bereshit 28:18)',p1:'O Chafetz Chaim zt”l',p2:'O Chazon Ish zt”l',p3:'O Rav de Brisk zt”l',p4:'Rav Moshe Feinstein zt”l',
 week:'Parashá',search:'Buscar nas edições',ph:'Parashá, tema ou palavra',allw:'Todas as semanas',par:'Parashá',no:'N.º',n1:'1 semana',nn:'{n} semanas',found:'Encontrado na página',
  none:'Nenhuma edição corresponde. Tente outra palavra, ou escolha todas as semanas.',write:'Comentários, respostas e chidushim:',respect:'Contém palavras de Torá: trate com respeito.',
@@ -73,11 +73,11 @@ const avail=w=>w.langs.includes(ui)?'':`<p class="av">${esc(t('avail'))}: ${w.la
 const pdf=(w,l)=>`pdf/Vayashkem-Yaakov-${w.name.en}-${w.year}-${CODE[l]}.pdf`;
 const wa=(w,l)=>'https://wa.me/?text='+encodeURIComponent(`${T[l].par} ${w.name[l]} · Vayashkem Yaakov\n${SITE}#${w.id}-${l}`);
 function hero(){
-  const w=W[0];if(!w)return;const l=best(w),d=(new Date(w.date+'T23:59')-Date.now())/864e5,ins=w.inside?.[l]||[];
+  const w=W[0];if(!w)return;const l=best(w),d=(new Date(w.date+'T23:59')-Date.now())/864e5,il=w.inside?.[ui]?ui:l,ins=w.inside?.[il]||[]; // topics in the reader's language; they open the edition shown
   $('now').innerHTML=`<div class="now"><button class="cov" data-go="${w.id}-${l}" aria-label="${esc(t('read')+': '+w.name[ui])}"><img src="pages/${w.id}-${l}-cover.webp" alt="" width="520" height="735"></button><div>
 <div class="hd"><p class="lab">${esc(t(d>=0&&d<7?'now':'last'))}</p><h2>${nm(w)}</h2><p class="m">${esc(t('no'))} ${w.no} · ${esc(hd(w))}${w.special?' · '+esc(t(w.special)):''}</p>${avail(w)}</div>
 <div class="rest"><div class="act"><button class="btn p" data-go="${w.id}-${l}">${esc(t('read'))}</button>${/claude/.test(location.hostname)?'':`<a class="btn" href="${pdf(w,l)}" download>PDF</a>`}<a class="btn" href="${wa(w,l)}" target="_blank" rel="noopener">WhatsApp</a></div>
-${ins.length?`<h3>${esc(t('inside'))}</h3><ul lang="${l}" dir="${l==='he'?'rtl':'ltr'}">${ins.map(([n,a,b])=>`<li><button data-go="${w.id}-${l}-a${n}">${a}${b?`<small>${b}</small>`:''}</button></li>`).join('')}</ul>`:''}</div></div></div>`;
+${ins.length?`<h3>${esc(t('inside'))}</h3><ul lang="${il}" dir="${il==='he'?'rtl':'ltr'}">${ins.map(([n,a,b])=>`<li><button data-go="${w.id}-${l}-s${n}">${a}${b?`<small>${b}</small>`:''}</button></li>`).join('')}</ul>`:''}</div></div></div>`;
 }
 function draw(){
   hero();document.querySelectorAll('#topics button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.q===$('q').value));
@@ -105,7 +105,7 @@ ${hits.length?`<div class="hits">${esc(t('found'))}${hits.map(([l,ps])=>`<div><s
 }
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 function route(){
-  const m=location.hash.slice(1).match(/^([a-z-]+?)-(he|en|fr|pt)(?:-(a?)(\d+))?$/),w=m&&W.find(x=>x.id===m[1]&&x.langs.includes(m[2]));
+  const m=location.hash.slice(1).match(/^([a-z-]+?)-(he|en|fr|pt)(?:-([as]?)(\d+))?$/),w=m&&W.find(x=>x.id===m[1]&&x.langs.includes(m[2]));
   if(!w){const was=!$('view').hidden;$('view').hidden=true;$('home').hidden=false;cur=null;document.title='Vayashkem Yaakov · וישכם יעקב';if(was)scrollTo(0,homeY);return}
   if($('view').hidden)homeY=scrollY;
   const l=m[2],k=`${w.id}-${l}`;cur={w,l};
@@ -120,10 +120,12 @@ function route(){
   const i=W.indexOf(w),pick=x=>x&&`${x.id}-${x.langs.includes(ui)?ui:x.langs.includes(l)?l:x.langs[0]}`;
   for(const [id,x] of [['older',W[i+1]],['newer',W[i-1]]]){$(id).style.visibility=x?'':'hidden';if(x){$(id).dataset.go=pick(x);$(id).textContent=`${t(id)}: ${x.name[ui]}`}}
   zoom=1;size();$('scroll').scrollLeft=0;
-  // readable text where the issue has it; a link to a printed page opens the pages
+  // always opens the printed pages; -s8 goes to article 8 on them, -a8 to article 8 in the large-text view
   const txt=w.text?.includes(l);$('seg').hidden=!txt;
-  setMode(!txt||(m[4]&&!m[3])?'pages':m[3]?'text':store.get('vy-mode')||'text');
-  if(txt)text(k,m[3]&&m[4]);
+  setMode(txt&&m[3]==='a'?'text':'pages');
+  if(txt)text(k,m[3]==='a'&&m[4]);
+  const at=m[3]==='s'&&w.inside?.[l]?.find(i=>i[0]==m[4])?.[3];
+  if(at)return jump(at);
   const p=m[4]&&!m[3]&&$('pg'+m[4]);
   p?scrollTo(0,p.getBoundingClientRect().top+scrollY-document.querySelector('.bar').offsetHeight-8):scrollTo(0,0);
 }
@@ -139,12 +141,22 @@ async function text(k,art){
   `<h2>${x.h}</h2><div class="sc" tabindex="0"><table><thead><tr><th>${x.city}</th>${x.rows.map(r=>`<th>${r}</th>`).join('')}</tr></thead><tbody>${x.c.map(c=>`<tr><th>${c[0]}</th>${c.slice(1).map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="nt">${x.sub}</p><p class="nt">${x.nt}</p><p class="nt"><b>${d.ded[0]}</b> ${d.ded[1]}</p>`;
   const a=art&&$('a'+art);if(a)a.scrollIntoView();
 }
+// go to one article on the printed pages: at = [page, x, y, width, height], as shares of the page
+function jump([n,x,y,w,h]){
+  const im=$('pg'+n);if(innerWidth<600){zoom=Math.min(4,.92*$('scroll').clientWidth/(w*fit()));size()}
+  const W=im.offsetWidth,H=im.offsetHeight,bar=document.querySelector('.bar').offsetHeight;
+  scrollTo(0,im.getBoundingClientRect().top+scrollY+y*H-bar-16);
+  $('scroll').scrollLeft=im.offsetLeft+(x+w/2)*W-$('scroll').clientWidth/2;
+  const m=document.createElement('div');m.className='mark';
+  m.style.cssText=`left:${im.offsetLeft+x*W-3}px;top:${im.offsetTop+y*H-3}px;width:${w*W+6}px;height:${h*H+6}px`;
+  $('pages').append(m);setTimeout(()=>m.remove(),2600);
+}
 const fit=()=>Math.min($('scroll').clientWidth-(innerWidth<600?0:36),980);
 function size(){$('pages').style.width=fit()*zoom+'px';$('pages').classList.toggle('big',zoom>1)}
 // zoom while keeping the point (cx,cy) of the screen in place
 function setZoom(z,cx=innerWidth/2,cy=innerHeight/2){
   z=Math.max(1,Math.min(4,z));if(z===zoom)return;
-  const im=[...$('pages').children].find(e=>e.getBoundingClientRect().bottom>cy)||$('pages').lastChild,r=im.getBoundingClientRect(),fx=(cx-r.left)/r.width,fy=(cy-r.top)/r.height;
+  const ims=[...$('pages').querySelectorAll('img')],im=ims.find(e=>e.getBoundingClientRect().bottom>cy)||ims.at(-1),r=im.getBoundingClientRect(),fx=(cx-r.left)/r.width,fy=(cy-r.top)/r.height;
   zoom=z;size();const n=im.getBoundingClientRect();
   $('scroll').scrollLeft+=n.left+fx*n.width-cx;scrollBy(0,n.top+fy*n.height-cy);
 }
@@ -165,7 +177,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b
 $('back').onclick=()=>go('');
 const step=u=>{if(mode==='text'){rs=Math.max(.85,Math.min(1.6,rs+u*.1));store.set('vy-rs',rs);$('read').style.setProperty('--rs',rs)}else setZoom(u>0?zoom*1.35:zoom/1.35)};
 $('zi').onclick=()=>step(1);$('zo').onclick=()=>step(-1);
-for(const [id,x] of [['mt','text'],['mp','pages']])$(id).onclick=()=>{store.set('vy-mode',x);setMode(x);scrollTo(0,0)};
+for(const [id,x] of [['mt','text'],['mp','pages']])$(id).onclick=()=>{setMode(x);scrollTo(0,0)};
 $('read').onclick=e=>{const b=e.target.closest('[data-a]');if(b)$('a'+b.dataset.a).scrollIntoView()};
 $('topics').onclick=e=>{const b=e.target.closest('button');if(b){$('q').value=$('q').value===b.dataset.q?'':b.dataset.q;draw()}};
 document.querySelectorAll('[data-to]').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.to).scrollIntoView()});
