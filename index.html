@@ -46,8 +46,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;text-wrap:balance}
 <div id="home">
 <style>
 .nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
-.nav .in{display:flex;align-items:center;gap:20px;height:56px}
-.nav b{font:400 23px/1 var(--head);color:var(--pale);margin-inline-end:auto}
+.nav .in{display:flex;align-items:center;justify-content:flex-end;gap:20px;height:56px}
 .nav a{color:#fff;text-decoration:none;font:600 16px var(--sans);padding:12px 0}.nav a:hover{color:var(--pale)}
 @media(max-width:600px){.nav a{display:none}}
 header{background:var(--navy);color:#fff;text-align:center;padding-bottom:120px}
@@ -62,7 +61,7 @@ h1{margin:0;font-size:clamp(50px,7vw,78px);line-height:1.12;color:var(--pale)}
 .ttl p{margin:6px auto 0;max-width:30em}.ttl .la{font:400 23px/1.25 var(--head)}.ttl .de{font:400 17px/1.45 var(--sans);color:#dfe6f0}
 @media(max-width:900px){header{padding-bottom:104px}.mast{grid-template-columns:1fr 1fr;gap:14px 6px;align-items:start}.ttl{grid-column:1/-1;grid-row:1}.pair{gap:6px}figure{flex:1 1 0;width:auto;max-width:130px}figcaption b{padding:2px 4px;font-size:clamp(10.5px,3vw,13px)}figure img{width:50px;height:62px;border-width:2px;margin-bottom:6px}figcaption{font-size:12px}}
 </style>
-<nav class="nav"><div class="in"><b lang="he">וישכם יעקב</b><a href="#" data-to="archive" data-t="nav1"></a><a href="#" data-to="join" data-t="nav2"></a><div class="lm" id="lh"></div></div></nav>
+<nav class="nav"><div class="in"><a href="#" data-to="archive" data-t="nav1"></a><a href="#" data-to="join" data-t="nav2"></a><div class="lm" id="lh"></div></div></nav>
 <header><div class="in mast">
 <div class="pair"><figure><img src="img/chafetz-chaim.webp" alt="" width="84" height="104"><figcaption data-t="p1"></figcaption></figure><figure><img src="img/chazon-ish.webp" alt="" width="84" height="104"><figcaption data-t="p2"></figcaption></figure></div>
 <div class="ttl"><div class="bsd" lang="he">בס״ד</div><h1 lang="he" dir="rtl">וַיַּשְׁכֵּם יַעֲקֹב</h1><p class="la" id="latin"></p><p class="de" data-t="desc"></p></div>
