@@ -72,6 +72,8 @@ const nm=w=>`${esc(w.name[ui])}${ui==='he'?'':` <span class="he2" lang="he">${es
 const avail=w=>w.langs.includes(ui)?'':`<p class="av">${esc(t('avail'))}: ${w.langs.map(l=>`<span lang="${l}">${LN[l]}</span>`).join(' · ')}</p>`;
 const pdf=(w,l)=>`pdf/Vayashkem-Yaakov-${w.name.en}-${w.year}-${CODE[l]}.pdf`;
 const wa=(w,l)=>'https://wa.me/?text='+encodeURIComponent(`${T[l].par} ${w.name[l]} · Vayashkem Yaakov\n${SITE}#${w.id}-${l}`);
+// index of the page a link points to, so that it loads first
+const want=(w,l,m)=>(m[3]==='s'?w.inside?.[l]?.find(i=>i[0]==m[4])?.[3]?.[0]:+m[4])-1;
 function hero(){
   const w=W[0];if(!w)return;const l=best(w),d=(new Date(w.date+'T23:59')-Date.now())/864e5,il=w.inside?.[ui]?ui:l,ins=w.inside?.[il]||[]; // topics in the reader's language; they open the edition shown
   $('now').innerHTML=`<div class="now"><button class="cov" data-go="${w.id}-${l}" aria-label="${esc(t('read')+': '+w.name[ui])}"><img src="pages/${w.id}-${l}-cover.webp" alt="" width="520" height="735"></button><div>
@@ -116,7 +118,7 @@ function route(){
   menu($('vl'),w.langs,l);
   $('zi').setAttribute('aria-label',t('zin'));$('zo').setAttribute('aria-label',t('zout'));$('mt').textContent=t('mt');$('mp').textContent=t('mp');
   $('pdf').textContent=t('pdf');$('pdf').href=pdf(w,l);$('pdf').hidden=/claude/.test(location.hostname);$('wa').href=wa(w,l);
-  $('pages').innerHTML=Array.from({length:w.pages[l]},(_,i)=>`<img id="pg${i+1}" src="pages/${k}-${i+1}.webp" alt="${esc(name+', '+LN[l]+', '+t('page')+' '+(i+1))}" width="1737" height="2457"${i>1?' loading="lazy"':''}>`).join('');
+  $('pages').innerHTML=Array.from({length:w.pages[l]},(_,i)=>`<img id="pg${i+1}" src="pages/${k}-${i+1}.webp" alt="${esc(name+', '+LN[l]+', '+t('page')+' '+(i+1))}" width="1737" height="2457"${m[4]&&m[3]!=='a'&&i!==want(w,l,m)?' loading="lazy"':m[4]?' fetchpriority="high"':i>1?' loading="lazy"':''}>`).join('');
   const i=W.indexOf(w),pick=x=>x&&`${x.id}-${x.langs.includes(ui)?ui:x.langs.includes(l)?l:x.langs[0]}`;
   for(const [id,x] of [['older',W[i+1]],['newer',W[i-1]]]){$(id).style.visibility=x?'':'hidden';if(x){$(id).dataset.go=pick(x);$(id).textContent=`${t(id)}: ${x.name[ui]}`}}
   zoom=1;size();$('scroll').scrollLeft=0;
@@ -149,7 +151,7 @@ function jump([n,x,y,w,h]){
   $('scroll').scrollLeft=im.offsetLeft+(x+w/2)*W-$('scroll').clientWidth/2;
   const m=document.createElement('div');m.className='mark';
   m.style.cssText=`left:${im.offsetLeft+x*W-3}px;top:${im.offsetTop+y*H-3}px;width:${w*W+6}px;height:${h*H+6}px`;
-  $('pages').append(m);setTimeout(()=>m.remove(),2600);
+  $('pages').append(m);const bye=()=>{m.style.animation='mk 2.6s forwards';setTimeout(()=>m.remove(),2600)};im.complete?bye():(im.onload=im.onerror=bye); // stays until the page has loaded
 }
 const fit=()=>Math.min($('scroll').clientWidth-(innerWidth<600?0:36),980);
 function size(){$('pages').style.width=fit()*zoom+'px';$('pages').classList.toggle('big',zoom>1)}
