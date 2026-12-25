@@ -1,7 +1,7 @@
 {
 const $=id=>document.getElementById(id);
-const LN={he:'עברית',en:'English',fr:'Français',pt:'Português'};
-const CODE={he:'HE',en:'EN',fr:'FR',pt:'POR'},SHORT={he:'עב',en:'EN',fr:'FR',pt:'PT'};
+const LN={he:'עברית',en:'English',fr:'Français',pt:'Português',it:'Italiano',es:'Español'};
+const CODE={he:'HE',en:'EN',fr:'FR',pt:'POR',it:'ITA',es:'ESP'},SHORT={he:'עב',en:'EN',fr:'FR',pt:'PT',it:'IT',es:'ES'};
 const MAIL='vayashkemyakov@gmail.com',SITE=/claude/.test(location.hostname)?'https://vayashkem.com/':location.origin+location.pathname;
 const T={
 en:{nav1:'All issues',nav2:'Get it weekly',desc:'A weekly Torah digest: divrei Torah on the parsha, stories of tzaddikim, mussar, halachah, riddles and Daf Yomi.',now:'This Shabbos',last:'Latest issue',read:'Read the issue',inside:'Inside this issue',avail:'Available in',past:'Find an issue',mt:'Large text',mp:'Printed pages',toc:'In this issue',chazak:'Shabbos Chazak',sub1:'Get it every week',sub2:'Free by email, in the language you choose.',sub3:'Ask to receive it',ded1:'Dedicate an issue',ded2:'For a yahrzeit, a bris, a refuah sheleimah or any simchah. Free of charge, ready to print and hand out.',ded3:'Dedicate an issue',topics:[['Prayer'],['Teshuvah'],['Yosef'],['Chanukah'],['Lashon hara'],['Riddles','riddle']],
@@ -23,7 +23,17 @@ pt:{nav1:'Todas as edições',nav2:'Receber',desc:'Uma coletânea semanal de Tor
  lang:'Idioma',title:'Vayashkem Yaacov',verse:'“E Yaacov levantou-se de madrugada” (Bereshit 28:18)',p1:'O Chafetz Chaim zt”l',p2:'O Chazon Ish zt”l',p3:'O Rav de Brisk zt”l',p4:'Rav Moshe Feinstein zt”l',
 week:'Parashá',search:'Buscar nas edições',ph:'Parashá, tema ou palavra',allw:'Todas as semanas',par:'Parashá',no:'N.º',n1:'1 semana',nn:'{n} semanas',found:'Encontrado na página',
  none:'Nenhuma edição corresponde. Tente outra palavra, ou escolha todas as semanas.',write:'Comentários, respostas e chidushim:',respect:'Contém palavras de Torá: trate com respeito.',
- back:'Todas as edições',pdf:'PDF',older:'Semana anterior',newer:'Próxima semana',page:'Página',zin:'Ampliar',zout:'Reduzir',chanukah:'Shabat Chanuká',zos:'Shabat Chanuká · Zot Chanuká',kislev:'de Kislev',teves:'de Tevet',bereishis:'Sefer Bereshit',err:'Não foi possível carregar o arquivo. Atualize a página.'}};
+ back:'Todas as edições',pdf:'PDF',older:'Semana anterior',newer:'Próxima semana',page:'Página',zin:'Ampliar',zout:'Reduzir',chanukah:'Shabat Chanuká',zos:'Shabat Chanuká · Zot Chanuká',kislev:'de Kislev',teves:'de Tevet',bereishis:'Sefer Bereshit',err:'Não foi possível carregar o arquivo. Atualize a página.'},
+it:{nav1:'Tutti i numeri',nav2:'Ricevilo',desc:'Un foglio settimanale di Torà: divrè Torà sulla parashà, storie di tzaddikim, mussar, halachà, indovinelli e Daf Yomi.',now:'Questo Shabbat',last:'Ultimo numero',read:'Leggi il numero',inside:'In questo numero',avail:'Disponibile in',past:'Trova un numero',mt:'Testo grande',mp:'Pagine stampate',toc:'In questo numero',chazak:'Shabbat Chazak',sub1:'Ricevilo ogni settimana',sub2:'Gratis, per e-mail, nella lingua che preferisci.',sub3:'Chiedi di riceverlo',ded1:'Dedica un numero',ded2:'Per un anniversario, una milà, una refuà shelemà o ogni simchà. Gratis, pronto da stampare e distribuire.',ded3:'Dedica un numero',topics:[['Preghiera'],['Teshuvà'],['Yosef'],['Chanukkà'],['Lashon harà'],['Indovinelli','indovinell']],
+ lang:'Lingua',title:'Vayashkem Yaakov',verse:'«E Ya’akov si alzò di buon mattino» (Bereshìt 28, 18)',p1:'Il Chafetz Chaim zz”l',p2:'Il Chazon Ish zz”l',p3:'Il Rav di Brisk zz”l',p4:'Rav Moshe Feinstein zz”l',
+week:'Parashà',search:'Cerca nei numeri',ph:'Parashà, tema o parola',allw:'Tutte le settimane',par:'Parashà',no:'N.',n1:'1 settimana',nn:'{n} settimane',found:'Trovato a pagina',
+ none:'Nessun numero corrisponde. Prova un’altra parola, o scegli tutte le settimane.',write:'Osservazioni, risposte e chiddushim:',respect:'Contiene parole di Torà: trattare con rispetto.',
+ back:'Tutti i numeri',pdf:'PDF',older:'Settimana precedente',newer:'Settimana successiva',page:'Pagina',zin:'Ingrandisci',zout:'Riduci',chanukah:'Shabbat Chanukkà',zos:'Shabbat Chanukkà · Zot Chanukkà',kislev:'Kislev',teves:'Tevet',bereishis:'Sefer Bereshìt',err:'Impossibile caricare l’archivio. Aggiorna la pagina.'},
+es:{nav1:'Todos los números',nav2:'Recibirla',desc:'Una hoja semanal de Torá: divré Torá sobre la parashá, relatos de tzadikim, musar, halajá, adivinanzas y Daf Yomí.',now:'Este Shabat',last:'Último número',read:'Leer el número',inside:'En este número',avail:'Disponible en',past:'Buscar un número',mt:'Texto grande',mp:'Páginas impresas',toc:'En este número',chazak:'Shabat Jazak',sub1:'Recíbala cada semana',sub2:'Gratis, por correo electrónico, en el idioma que prefiera.',sub3:'Pedir recibirla',ded1:'Dedicar un número',ded2:'Por un aniversario, un brit, una refuá shelemá o cualquier simjá. Gratis, lista para imprimir y repartir.',ded3:'Dedicar un número',topics:[['Plegaria'],['Teshuvá'],['Yosef'],['Janucá'],['Lashón hará'],['Adivinanzas','adivinanza']],
+ lang:'Idioma',title:'Vayashkem Yaakov',verse:'«Y madrugó Yaakov por la mañana» (Bereshit 28:18)',p1:'El Jafetz Jaim zt”l',p2:'El Jazón Ish zt”l',p3:'El Rav de Brisk zt”l',p4:'Rav Moshe Feinstein zt”l',
+week:'Parashá',search:'Buscar en los números',ph:'Parashá, tema o palabra',allw:'Todas las semanas',par:'Parashá',no:'N.º',n1:'1 semana',nn:'{n} semanas',found:'Encontrado en la página',
+ none:'Ningún número coincide. Pruebe otra palabra, o elija todas las semanas.',write:'Comentarios, respuestas y jidushim:',respect:'Contiene palabras de Torá: trátese con respeto.',
+ back:'Todos los números',pdf:'PDF',older:'Semana anterior',newer:'Semana siguiente',page:'Página',zin:'Ampliar',zout:'Reducir',chanukah:'Shabat Janucá',zos:'Shabat Janucá · Zot Janucá',kislev:'de Kislev de',teves:'de Tevet de',bereishis:'Séfer Bereshit',err:'No se pudo cargar el archivo. Actualice la página.'}};
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 let W=[],TX={};
 // the site speaks the language of the last edition opened, or else the browser's
@@ -39,7 +49,7 @@ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05bd\u05bf-\u05
 const HN=n=>({15:'ט״ו',16:'ט״ז'})[n]||(()=>{const a=['','א','ב','ג','ד','ה','ו','ז','ח','ט'],b=['','י','כ','ל'];const s=b[n/10|0]+a[n%10];return s.length>1?s.slice(0,-1)+'״'+s.slice(-1):s+'׳'})();
 const YR=y=>{const a=['','א','ב','ג','ד','ה','ו','ז','ח','ט'],b=['','י','כ','ל','מ','נ','ס','ע','פ','צ'],r=y-5700;const s='תש'+b[r/10|0]+a[r%10];return s.slice(0,-1)+'״'+s.slice(-1)};
 const hd=w=>ui==='he'?`${HN(w.day)} ${t(w.month)} ${YR(w.year)}`:`${w.day} ${t(w.month)} ${w.year}`;
-const gd=w=>new Date(w.date+'T12:00:00').toLocaleDateString({he:'he-IL',en:'en-US',fr:'fr-FR',pt:'pt-BR'}[ui],{day:'numeric',month:'long',year:'numeric'});
+const gd=w=>new Date(w.date+'T12:00:00').toLocaleDateString({he:'he-IL',en:'en-US',fr:'fr-FR',pt:'pt-BR',it:'it-IT',es:'es-ES'}[ui],{day:'numeric',month:'long',year:'numeric'});
 // everything a reader might type for a week, in every language
 const meta=w=>norm([...Object.values(w.name),...Object.keys(T).flatMap(l=>[T[l].par,T[l][w.sefer],w.special?T[l][w.special]:'',T[l][w.month]]),w.id,w.no,w.day,w.year,YR(w.year),w.date].join(' '));
 
@@ -107,7 +117,7 @@ ${hits.length?`<div class="hits">${esc(t('found'))}${hits.map(([l,ps])=>`<div><s
 }
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 function route(){
-  const m=location.hash.slice(1).match(/^([a-z-]+?)-(he|en|fr|pt)(?:-([as]?)(\d+))?$/),w=m&&W.find(x=>x.id===m[1]&&x.langs.includes(m[2]));
+  const m=location.hash.slice(1).match(/^([a-z-]+?)-(he|en|fr|pt|it|es)(?:-([as]?)(\d+))?$/),w=m&&W.find(x=>x.id===m[1]&&x.langs.includes(m[2]));
   if(!w){const was=!$('view').hidden;$('view').hidden=true;$('home').hidden=false;cur=null;document.title='Vayashkem Yaakov · וישכם יעקב';if(was)scrollTo(0,homeY);return}
   if($('view').hidden)homeY=scrollY;
   const l=m[2],k=`${w.id}-${l}`;cur={w,l};

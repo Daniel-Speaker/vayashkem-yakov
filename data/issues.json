@@ -11,25 +11,33 @@
    "he": "ויחי",
    "en": "Vayechi",
    "fr": "Vaye’hi",
-   "pt": "Vaychi"
+   "pt": "Vaychi",
+   "it": "Vayechì",
+   "es": "Vayejí"
   },
   "special": "chazak",
   "langs": [
    "he",
    "en",
    "fr",
-   "pt"
+   "pt",
+   "it",
+   "es"
   ],
   "pages": {
    "he": 4,
    "en": 4,
    "fr": 4,
-   "pt": 4
+   "pt": 4,
+   "it": 4,
+   "es": 4
   },
   "text": [
    "en",
    "fr",
-   "pt"
+   "pt",
+   "it",
+   "es"
   ],
   "inside": {
    "en": [
@@ -279,6 +287,130 @@
       0.0308
      ]
     ]
+   ],
+   "it": [
+    [
+     8,
+     "Vivo per te",
+     "Racconto",
+     [
+      3,
+      0.0428,
+      0.2048,
+      0.2936,
+      0.0665
+     ]
+    ],
+    [
+     1,
+     "Trentaquattro anni di vita",
+     "Ba’al HaTurim · Or HaChaim",
+     [
+      1,
+      0.0428,
+      0.4055,
+      0.2936,
+      0.0801
+     ]
+    ],
+    [
+     6,
+     "Spada e arco: due strumenti della preghiera",
+     "Meshech Chochmà · Maskil LeDavid · Ma’ayanà shel Torà",
+     [
+      2,
+      0.3532,
+      0.2275,
+      0.2936,
+      0.1147
+     ]
+    ],
+    [
+     12,
+     "La maldicenza: una freccia senza ritorno",
+     "Sha’arè Teshuvà · Rashì",
+     [
+      3,
+      0.6636,
+      0.501,
+      0.2936,
+      0.0801
+     ]
+    ],
+    [
+     16,
+     "Indovinelli sulla parashà Vayechì",
+     "",
+     [
+      4,
+      0.3532,
+      0.4245,
+      0.2936,
+      0.0467
+     ]
+    ]
+   ],
+   "es": [
+    [
+     8,
+     "Vivo por ti",
+     "Relato",
+     [
+      3,
+      0.0428,
+      0.3031,
+      0.2936,
+      0.0665
+     ]
+    ],
+    [
+     1,
+     "Treinta y cuatro años de vida",
+     "Baal HaTurim · Or HaJaim",
+     [
+      1,
+      0.0428,
+      0.4055,
+      0.2936,
+      0.0801
+     ]
+    ],
+    [
+     6,
+     "Espada y arco: dos herramientas de la plegaria",
+     "Méshej Jojmá · Maskil LeDavid · Maayaná shel Torá",
+     [
+      2,
+      0.3532,
+      0.3585,
+      0.2936,
+      0.1016
+     ]
+    ],
+    [
+     12,
+     "Lashón hará: una flecha que no vuelve",
+     "Shaaré Teshuvá · Rashi",
+     [
+      3,
+      0.6636,
+      0.5506,
+      0.2936,
+      0.0801
+     ]
+    ],
+    [
+     16,
+     "Adivinanzas sobre la parashá Vayejí",
+     "",
+     [
+      4,
+      0.3532,
+      0.4967,
+      0.2936,
+      0.0467
+     ]
+    ]
    ]
   }
  },
@@ -294,20 +426,26 @@
    "he": "ויגש",
    "en": "Vayigash",
    "fr": "Vayigach",
-   "pt": "Vayigash"
+   "pt": "Vayigash",
+   "it": "Vayigash",
+   "es": "Vayigash"
   },
   "special": null,
   "langs": [
    "he",
    "en",
    "fr",
-   "pt"
+   "pt",
+   "it",
+   "es"
   ],
   "pages": {
    "he": 4,
    "en": 4,
    "fr": 4,
-   "pt": 4
+   "pt": 4,
+   "it": 8,
+   "es": 8
   }
  },
  {
@@ -322,20 +460,26 @@
    "he": "מקץ",
    "en": "Miketz",
    "fr": "Mikets",
-   "pt": "Miketz"
+   "pt": "Miketz",
+   "it": "Miketz",
+   "es": "Miketz"
   },
   "special": "zos",
   "langs": [
    "he",
    "en",
    "fr",
-   "pt"
+   "pt",
+   "it",
+   "es"
   ],
   "pages": {
    "he": 4,
    "en": 4,
    "fr": 8,
-   "pt": 8
+   "pt": 8,
+   "it": 6,
+   "es": 6
   }
  },
  {
@@ -350,20 +494,26 @@
    "he": "וישב",
    "en": "Vayeshev",
    "fr": "Vayéchev",
-   "pt": "Vayeshev"
+   "pt": "Vayeshev",
+   "it": "Vayeshev",
+   "es": "Vayeshev"
   },
   "special": "chanukah",
   "langs": [
    "he",
    "en",
    "fr",
-   "pt"
+   "pt",
+   "it",
+   "es"
   ],
   "pages": {
    "he": 4,
    "en": 4,
    "fr": 4,
-   "pt": 4
+   "pt": 4,
+   "it": 6,
+   "es": 6
   }
  },
  {
@@ -378,20 +528,26 @@
    "he": "וישלח",
    "en": "Vayishlach",
    "fr": "Vayichla’h",
-   "pt": "Vayishlach"
+   "pt": "Vayishlach",
+   "it": "Vayishlach",
+   "es": "Vayishlaj"
   },
   "special": null,
   "langs": [
    "he",
    "en",
    "fr",
-   "pt"
+   "pt",
+   "it",
+   "es"
   ],
   "pages": {
    "he": 2,
    "en": 4,
    "fr": 4,
-   "pt": 4
+   "pt": 4,
+   "it": 4,
+   "es": 4
   }
  }
 ]
