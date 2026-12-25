@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const LN={he:'עברית',en:'English',fr:'Français',pt:'Português'};
 const CODE={he:'HE',en:'EN',fr:'FR',pt:'POR'},SHORT={he:'עב',en:'EN',fr:'FR',pt:'PT'};
-const MAIL='vayashkemyaakov@gmail.com',SITE=/claude/.test(location.hostname)?'https://vayashkem.com/':location.origin+location.pathname;
+const MAIL='vayashkemyakov@gmail.com',SITE=/claude/.test(location.hostname)?'https://vayashkem.com/':location.origin+location.pathname;
 const T={
 en:{nav1:'All issues',nav2:'Get it weekly',desc:'A weekly Torah digest: divrei Torah on the parsha, stories of tzaddikim, mussar, halachah, riddles and Daf Yomi.',now:'This Shabbos',last:'Latest issue',read:'Read the issue',inside:'Inside this issue',avail:'Available in',past:'Find an issue',mt:'Large text',mp:'Printed pages',toc:'In this issue',chazak:'Shabbos Chazak',sub1:'Get it every week',sub2:'Free by email, in the language you choose.',sub3:'Ask to receive it',ded1:'Dedicate an issue',ded2:'For a yahrzeit, a bris, a refuah sheleimah or any simchah. Free of charge, ready to print and hand out.',ded3:'Dedicate an issue',topics:[['Prayer'],['Teshuvah'],['Yosef'],['Chanukah'],['Lashon hara'],['Riddles','riddle']],
  lang:'Language',title:'Vayashkem Yaakov',verse:'“And Yaakov arose early in the morning” (Bereishis 28:18)',p1:'The Chafetz Chaim zt”l',p2:'The Chazon Ish zt”l',p3:'The Brisker Rav zt”l',p4:'Rav Moshe Feinstein zt”l',

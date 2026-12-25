@@ -10,4 +10,4 @@ Website of the weekly Torah digest, live at https://vayashkem.com. Static site: 
 
 Run locally: `python3 -m http.server`, then open http://localhost:8000.
 
-Contact: vayashkemyaakov@gmail.com
+Contact: vayashkemyakov@gmail.com
